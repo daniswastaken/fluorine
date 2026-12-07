@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+settings.json
+Countdowns/
+*.mp3
+*.ogg
+*.wav
+*.aiff
+*.aif
+raw_audio/
+norm_tmp/
+__pycache__/
